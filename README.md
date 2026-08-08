@@ -4,7 +4,7 @@ This is a microservices-based application for managing user registrations and co
 
 ## Prerequisites
 - Java 21+ and Maven 3.6+
-- MySQL 8+ running on localhost:3306 (create database `complaint_db` with user `root` / password `SUJAL@2377` or update properties)
+- MySQL 8+ running on localhost:3306 (create database `complaint_db` with user `root` / password `<your-mysql-password>` or update properties)
 - Open the project in VSCode: File > Open Folder > Select `C:\Users\sujal\Desktop\complaint-management-portal`
 
 ## Setup

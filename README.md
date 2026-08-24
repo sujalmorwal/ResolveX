@@ -17,7 +17,7 @@ This is a microservices-based application for managing user registrations and co
    ```
 cd C:\Users\sujal\Desktop\complaint-management-portal\eureka-server ; & "C:\Users\sujal\Downloads\apache-maven-3.9.11-bin (1)\apache-maven-3.9.11\bin\mvn.bat" spring-boot:run
    ```
-   - Access dashboard: http://localhost:8761
+   - Access dashboard: http://localhost:8762
 
 3. Run User Service (port 8081):
    ```
